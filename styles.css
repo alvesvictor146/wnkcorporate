@@ -1240,20 +1240,26 @@ ul, ol {
   border-bottom: 1px solid var(--border-subtle);
 }
 
-/* Barra de Seleção de Segmentos Conforme Padrão Dark Luxury Gold do Site */
+/* Grade de Seleção de Segmentos com Cards Ilustrados (Imagem de Fundo + Nome no Centro) */
 .segments-filter-bar {
   display: flex;
-  align-items: center;
-  gap: 1.5rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
   margin-top: 2.5rem;
   margin-bottom: 3rem;
-  padding: 1.5rem 1.75rem;
+  padding: 1.75rem;
   background: linear-gradient(135deg, rgba(14, 24, 42, 0.85) 0%, rgba(7, 13, 24, 0.95) 100%);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border: 1px solid var(--border-medium);
   border-radius: var(--radius-md);
   box-shadow: 0 12px 36px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(201, 166, 107, 0.2);
+}
+
+[data-theme="light"] .segments-filter-bar {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.92) 0%, rgba(245, 241, 233, 0.96) 100%);
+  box-shadow: 0 10px 30px rgba(10, 18, 32, 0.08);
 }
 
 .segments-filter-label {
@@ -1280,84 +1286,140 @@ ul, ol {
 }
 
 .segments-filter-list {
-  display: flex;
-  align-items: stretch;
-  gap: 0.85rem;
-  flex: 1;
-  overflow-x: auto;
-  padding: 0.35rem 0.2rem;
-  scrollbar-width: thin;
-  scrollbar-color: rgba(201, 166, 107, 0.35) transparent;
-}
-
-.segments-filter-list::-webkit-scrollbar {
-  height: 4px;
-}
-
-.segments-filter-list::-webkit-scrollbar-thumb {
-  background: rgba(201, 166, 107, 0.35);
-  border-radius: 4px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.15rem;
+  width: 100%;
 }
 
 .segment-tab-btn {
-  display: inline-flex;
+  position: relative;
+  display: flex;
   align-items: center;
   justify-content: center;
-  gap: 0.65rem;
-  min-height: 54px;
-  padding: 0.85rem 1.35rem;
-  background: var(--bg-card);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-sm);
-  color: var(--text-secondary);
+  text-align: center;
+  min-height: 112px;
+  padding: 1.15rem 1.35rem;
+  background: #070D18;
+  border: 1.5px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  color: #FFFFFF;
   font-family: var(--font-heading);
-  font-size: 0.92rem;
-  font-weight: 600;
+  font-size: 1.02rem;
+  font-weight: 700;
   cursor: pointer;
-  transition: all var(--transition-fast);
-  white-space: nowrap;
-  flex-shrink: 0;
-  backdrop-filter: blur(8px);
+  transition: all 0.3s ease;
+  overflow: hidden;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.36);
+  white-space: normal;
+}
+
+.segment-tab-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  transition: transform 0.5s ease, filter 0.5s ease;
+  filter: brightness(0.92) contrast(1.06);
+}
+
+.segment-tab-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    90deg,
+    rgba(6, 11, 22, 0.82) 0%,
+    rgba(6, 11, 22, 0.56) 50%,
+    rgba(6, 11, 22, 0.72) 100%
+  );
+  transition: background 0.35s ease;
+}
+
+.segment-tab-title {
+  position: relative;
+  z-index: 2;
+  color: #FFFFFF;
+  font-family: var(--font-heading);
+  font-size: 1.04rem;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.01em;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.9);
+  transition: color 0.25s ease, transform 0.25s ease;
 }
 
 .segment-tab-btn:hover {
-  background: rgba(201, 166, 107, 0.12);
   border-color: var(--gold-400);
-  color: var(--gold-200);
-  transform: translateY(-2px);
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.5);
 }
 
-.segment-tab-arrow {
-  display: none;
-  font-size: 1.05rem;
-  font-weight: 800;
-  line-height: 1;
+.segment-tab-btn:hover .segment-tab-bg,
+.segment-tab-btn.active .segment-tab-bg {
+  transform: scale(1.07);
+}
+
+.segment-tab-btn:hover .segment-tab-overlay {
+  background: linear-gradient(
+    90deg,
+    rgba(6, 11, 22, 0.72) 0%,
+    rgba(6, 11, 22, 0.44) 50%,
+    rgba(6, 11, 22, 0.62) 100%
+  );
 }
 
 .segment-tab-btn.active {
+  border: 2px solid var(--gold-400);
+  box-shadow: 0 0 0 1px rgba(201, 166, 107, 0.35), 0 10px 28px rgba(201, 166, 107, 0.3);
+}
+
+.segment-tab-btn.active .segment-tab-overlay {
+  background: linear-gradient(
+    90deg,
+    rgba(7, 13, 24, 0.74) 0%,
+    rgba(160, 124, 64, 0.32) 50%,
+    rgba(7, 13, 24, 0.68) 100%
+  );
+}
+
+.segment-tab-btn.active .segment-tab-title {
+  color: #F7E4BE;
+}
+
+.segment-tab-btn.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 22%;
+  right: 22%;
+  height: 3px;
   background: var(--gradient-gold);
-  border-color: var(--gold-300);
-  color: #070D18;
-  font-weight: 700;
-  box-shadow: var(--shadow-gold), 0 4px 18px rgba(201, 166, 107, 0.35);
+  border-radius: 3px 3px 0 0;
+  z-index: 3;
 }
 
-.segment-tab-btn.active .segment-tab-arrow {
-  display: inline-block;
-  transform: translateY(-1px);
-  color: #070D18;
+@media (max-width: 960px) {
+  .segments-filter-list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.95rem;
+  }
 }
 
-@media (max-width: 1080px) {
+@media (max-width: 580px) {
   .segments-filter-bar {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 1.25rem;
+    padding: 1.15rem;
     gap: 1rem;
   }
   .segments-filter-list {
-    width: 100%;
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+  }
+  .segment-tab-btn {
+    min-height: 92px;
+    padding: 1rem;
   }
 }
 

@@ -2784,3 +2784,238 @@ ul, ol {
   font-size: 0.84rem;
   margin-bottom: 0.35rem;
 }
+
+/* Portfólio Completo Track Record (1986 - 2027) */
+.track-tradition-banner {
+  margin-top: 3.5rem;
+  margin-bottom: 1.75rem;
+  padding: 1.5rem 2rem;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, rgba(201, 166, 107, 0.14) 0%, rgba(14, 24, 42, 0.88) 100%);
+  border: 1px solid var(--border-medium);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+[data-theme="light"] .track-tradition-banner {
+  background: linear-gradient(135deg, rgba(201, 166, 107, 0.16) 0%, rgba(255, 255, 255, 0.95) 100%);
+}
+
+.track-tradition-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+  color: var(--gold-300);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+[data-theme="light"] .track-tradition-title {
+  color: var(--gold-600);
+}
+
+.track-tradition-sub {
+  font-family: var(--font-heading);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--text-secondary);
+  margin-bottom: 0.25rem;
+}
+
+.track-filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-bottom: 1.5rem;
+}
+
+.track-filter-pill {
+  padding: 0.55rem 1.1rem;
+  border-radius: var(--radius-full);
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  font-family: var(--font-heading);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.track-filter-pill:hover {
+  border-color: var(--gold-400);
+  color: var(--text-primary);
+}
+
+.track-filter-pill.active {
+  background: var(--gradient-gold);
+  border-color: var(--gold-300);
+  color: #070D18;
+}
+
+.track-portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  max-height: 580px;
+  overflow-y: auto;
+  padding-right: 0.6rem;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(201, 166, 107, 0.5) rgba(255, 255, 255, 0.05);
+}
+
+.track-portfolio-grid::-webkit-scrollbar {
+  width: 6px;
+}
+
+.track-portfolio-grid::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 6px;
+}
+
+.track-portfolio-grid::-webkit-scrollbar-thumb {
+  background: rgba(201, 166, 107, 0.45);
+  border-radius: 6px;
+}
+
+@media (max-width: 1024px) {
+  .track-portfolio-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .track-portfolio-grid {
+    grid-template-columns: 1fr;
+    max-height: 500px;
+  }
+}
+
+.track-mini-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: transform var(--transition-fast), border-color var(--transition-fast);
+}
+
+.track-mini-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--gold-400);
+}
+
+.track-mini-img {
+  position: relative;
+  height: 150px;
+  overflow: hidden;
+  background: #050B1E;
+}
+
+.track-mini-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.track-mini-card:hover .track-mini-img img {
+  transform: scale(1.06);
+}
+
+.track-mini-year {
+  position: absolute;
+  top: 0.7rem;
+  right: 0.7rem;
+  background: var(--gradient-gold);
+  color: #070D18;
+  font-family: var(--font-heading);
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radius-full);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.track-mini-cat {
+  position: absolute;
+  bottom: 0.6rem;
+  left: 0.7rem;
+  background: rgba(5, 11, 30, 0.85);
+  color: var(--gold-300);
+  border: 1px solid rgba(201, 166, 107, 0.35);
+  font-family: var(--font-heading);
+  font-size: 0.66rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius-sm);
+  backdrop-filter: blur(6px);
+}
+
+.track-mini-body {
+  padding: 1.05rem 1.15rem 1.15rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.track-mini-title {
+  font-family: var(--font-heading);
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.3;
+  margin-bottom: 0.35rem;
+}
+
+.track-mini-loc {
+  font-size: 0.82rem;
+  color: var(--gold-400);
+  font-weight: 600;
+  margin-bottom: 0.45rem;
+}
+
+.track-mini-area {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.65rem;
+  line-height: 1.45;
+}
+
+.track-mini-footer {
+  margin-top: auto;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.track-mini-partners {
+  font-size: 0.72rem;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.track-mini-link {
+  font-size: 0.75rem;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--gold-400);
+  white-space: nowrap;
+}
+
+.track-mini-link:hover {
+  color: var(--gold-200);
+}

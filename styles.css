@@ -955,10 +955,20 @@ ul, ol {
 }
 
 .service-body {
-  padding: 2rem;
+  padding: 1.6rem 1.45rem;
   flex: 1;
   display: flex;
   flex-direction: column;
+}
+
+.service-card .btn {
+  white-space: normal;
+  text-align: center;
+  line-height: 1.35;
+  padding: 0.72rem 0.95rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  width: 100%;
 }
 
 .service-title {

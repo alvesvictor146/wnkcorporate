@@ -102,12 +102,54 @@ const translations = {
     "assets.title": "Segmentos de Ativos Comercializados",
     "assets.subtitle": "Dos grandes complexos industriais ao varejo capilarizado, atendemos demandas sob medida em mais de 30 categorias patrimoniais.",
     "assets.choose_segment": "Escolha o segmento:",
-    "segment.lajes": "Lajes Corporativas",
-    "segment.logistico": "Logístico",
-    "segment.renda_urbana": "Renda Urbana",
-    "segment.agro": "Agro",
-    "segment.shopping": "Shopping",
-    "segment.residencial": "Residencial e Residencial Estudantil",
+    "segment.academias": "Academias",
+    "segment.aeroportos_hangar": "Aeroportos e Hangar",
+    "segment.area_condominio_galpoes": "Área para Condomínio de Galpões",
+    "segment.areas_mcmv": "Áreas MCMV",
+    "segment.arenas": "Arenas",
+    "segment.armazens_alfandegados": "Armazéns alfandegados",
+    "segment.bancos_digitais": "Bancos Digitais",
+    "segment.bancos_privados": "Bancos Privados",
+    "segment.call_center": "Call center",
+    "segment.casas_aptos_exterior": "Casas e aptos no exterior",
+    "segment.centros_distribuicao": "Centros de distribuição",
+    "segment.condominios_logisticos": "Condomínios logísticos",
+    "segment.energia_eolica": "Energia e Parques Eólicos",
+    "segment.fazendas_haras": "Fazendas e Haras",
+    "segment.fazendas_mineradoras": "Fazendas e Mineradoras",
+    "segment.frigorificos": "Frigoríficos (suíno / bovino e aves)",
+    "segment.galpoes_retrofit": "Galpões (RETROFIT)",
+    "segment.galpoes_refrigerados": "Galpões refrigerados",
+    "segment.hidreletricas_pchs": "Hidrelétricas e PCH's",
+    "segment.hospitais": "Hospitais",
+    "segment.hoteis": "Hotéis",
+    "segment.ilhas": "Ilhas",
+    "segment.imoveis_exterior": "Imóveis no exterior",
+    "segment.papel_celulose": "Indústria de papel e celulose",
+    "segment.lojas_big_box": "Lojas Big Box “Tijolo”",
+    "segment.lojas_de_rua": "Lojas de rua",
+    "segment.lojas_fast_food": "Lojas e fast food",
+    "segment.ma": "M&A",
+    "segment.office_park": "Office Park",
+    "segment.pets": "Pets",
+    "segment.portos_sec": "Portos e Portos Secos",
+    "segment.pousadas": "Pousadas",
+    "segment.power_centers": "Power centers",
+    "segment.predio_monousuario": "Prédio monousuário",
+    "segment.predios_comerciais": "Prédios comerciais",
+    "segment.rede_farmacias": "Rede de farmácias",
+    "segment.supermercados_atacarejo": "Redes de Supermercados Atacarejo",
+    "segment.ensino_faculdades": "Redes de ensino e faculdades",
+    "segment.supermercados_varejistas": "Redes de Supermercados Varejistas",
+    "segment.refinaria_petroleo": "Refinaria de petróleo",
+    "segment.retrofit": "Retrofit",
+    "segment.shopping_centers": "Shopping Centers",
+    "segment.strip_malls": "Strip Malls",
+    "segment.terminal_portuario": "Terminal Portuário",
+    "segment.terrenos_loteamento": "Terrenos & Loteamento",
+    "segment.transportadoras": "Transportadoras",
+    "segment.usina_etanol": "Usina de Etanol",
+    "segment.usina_acucar": "Usina de Açúcar",
     "contact.f_or_wpp_btn": "Conversar pelo WhatsApp (+55 11 95580-5749)",
 
     // Track Record
@@ -322,12 +364,54 @@ const translations = {
     "assets.title": "Asset Classes Commercialized",
     "assets.subtitle": "From mega-logistics campuses to prime high-street retail, handling institutional mandates across over 30 asset categories.",
     "assets.choose_segment": "Select Asset Class:",
-    "segment.lajes": "Corporate Offices",
-    "segment.logistico": "Logistics & Industrial",
-    "segment.renda_urbana": "Urban Retail & Yield",
-    "segment.agro": "Agribusiness",
-    "segment.shopping": "Shopping",
-    "segment.residencial": "Residential & Student Housing",
+    "segment.academias": "Gyms & Fitness Chains",
+    "segment.aeroportos_hangar": "Airports & Hangars",
+    "segment.area_condominio_galpoes": "Land for Warehouse Parks",
+    "segment.areas_mcmv": "Affordable Housing Land (MCMV)",
+    "segment.arenas": "Arenas & Stadiums",
+    "segment.armazens_alfandegados": "Bonded Warehouses",
+    "segment.bancos_digitais": "Digital Banks",
+    "segment.bancos_privados": "Private Banks",
+    "segment.call_center": "Call Centers & BPO",
+    "segment.casas_aptos_exterior": "International Houses & Apartments",
+    "segment.centros_distribuicao": "Distribution Centers",
+    "segment.condominios_logisticos": "Logistics Parks",
+    "segment.energia_eolica": "Energy & Wind Farms",
+    "segment.fazendas_haras": "Farms & Stud Farms",
+    "segment.fazendas_mineradoras": "Farms & Mining Operations",
+    "segment.frigorificos": "Cold Meat Processing Plants",
+    "segment.galpoes_retrofit": "Warehouse Retrofit",
+    "segment.galpoes_refrigerados": "Refrigerated Warehouses",
+    "segment.hidreletricas_pchs": "Hydroelectric Plants & SHPs",
+    "segment.hospitais": "Hospitals & Healthcare",
+    "segment.hoteis": "Hotels & Resorts",
+    "segment.ilhas": "Private Islands",
+    "segment.imoveis_exterior": "International Real Estate",
+    "segment.papel_celulose": "Pulp & Paper Industry",
+    "segment.lojas_big_box": "Big Box Brick-and-Mortar Stores",
+    "segment.lojas_de_rua": "High Street Retail Stores",
+    "segment.lojas_fast_food": "Retail & Fast Food Chains",
+    "segment.ma": "Mergers & Acquisitions (M&A)",
+    "segment.office_park": "Office Parks",
+    "segment.pets": "Pet Retail & Veterinary Hubs",
+    "segment.portos_sec": "Ports & Dry Ports",
+    "segment.pousadas": "Boutique Inns & Lodges",
+    "segment.power_centers": "Power Centers",
+    "segment.predio_monousuario": "Single-Tenant Buildings",
+    "segment.predios_comerciais": "Commercial Office Buildings",
+    "segment.rede_farmacias": "Pharmacy Chains",
+    "segment.supermercados_atacarejo": "Cash & Carry Supermarket Chains",
+    "segment.ensino_faculdades": "Schools & University Networks",
+    "segment.supermercados_varejistas": "Retail Supermarket Chains",
+    "segment.refinaria_petroleo": "Oil Refineries",
+    "segment.retrofit": "Building Retrofit",
+    "segment.shopping_centers": "Shopping Centers",
+    "segment.strip_malls": "Strip Malls",
+    "segment.terminal_portuario": "Port Terminals",
+    "segment.terrenos_loteamento": "Land & Subdivisions",
+    "segment.transportadoras": "Freight & Logistics Carriers",
+    "segment.usina_etanol": "Ethanol Plants",
+    "segment.usina_acucar": "Sugar Mills",
     "contact.f_or_wpp_btn": "Chat on WhatsApp (+55 11 95580-5749)",
 
     // Track Record
@@ -510,7 +594,7 @@ const assetsData = {
 // ==========================================================================
 let currentLang = localStorage.getItem("wnk_lang") || "pt";
 let currentTheme = localStorage.getItem("wnk_theme") || "dark";
-let currentAssetTab = "lajes";
+let currentAssetTab = "academias";
 
 // ==========================================================================
 // 4. FUNÇÃO DE IDIOMA
@@ -601,11 +685,39 @@ function getAssetIconSvg(icon) {
   }
 }
 
+function getDynamicSegmentItems(segmentKey) {
+  const ptName = (translations.pt && translations.pt[`segment.${segmentKey}`]) || segmentKey;
+  const enName = (translations.en && translations.en[`segment.${segmentKey}`]) || ptName;
+  return [
+    {
+      icon: "building-2",
+      pt: `${ptName} — Compra, Venda & Aquisição`,
+      en: `${enName} — Acquisition & Sale`,
+      descPt: `Intermediação estratégica e originação confidencial de ativos em ${ptName}.`,
+      descEn: `Strategic brokerage and confidential origination of ${enName} assets.`
+    },
+    {
+      icon: "briefcase",
+      pt: `${ptName} — BTS & Locação Corporativa`,
+      en: `${enName} — BTS & Corporate Leasing`,
+      descPt: `Desenvolvimento Build to Suit e contratos de longo prazo sob medida para ${ptName}.`,
+      descEn: `Tailored Build to Suit development and long-term leases for ${enName}.`
+    },
+    {
+      icon: "trending-up",
+      pt: `${ptName} — Sale & Leaseback, Valuation & M&A`,
+      en: `${enName} — Sale & Leaseback, Valuation & M&A`,
+      descPt: `Estruturação financeira, desmobilização de capital e fusões no setor de ${ptName}.`,
+      descEn: `Financial structuring, capital release and M&A advisory in ${enName}.`
+    }
+  ];
+}
+
 function renderAssets() {
   const container = document.getElementById("assetsList");
   if (!container) return;
 
-  const list = assetsData[currentAssetTab] || [];
+  const list = assetsData[currentAssetTab] || getDynamicSegmentItems(currentAssetTab);
   container.innerHTML = "";
 
   list.forEach(item => {

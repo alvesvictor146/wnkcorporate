@@ -875,12 +875,18 @@ ul, ol {
    ========================================================================== */
 .services-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 2rem;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
   margin-top: 3.5rem;
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 1280px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 720px) {
   .services-grid {
     grid-template-columns: 1fr;
     max-width: 600px;
@@ -2667,3 +2673,104 @@ ul, ol {
   gap: 0.65rem;
 }
 
+
+/* ==========================================================================
+   MODAL ESTRUTURAÇÃO DE QUOTAS (4º PILAR DE SERVIÇOS)
+   ========================================================================== */
+.quotas-modal-card {
+  max-width: 920px;
+  width: 100%;
+  padding: 2.5rem;
+  color: var(--text-primary);
+}
+
+@media (max-width: 640px) {
+  .quotas-modal-card {
+    padding: 1.5rem;
+  }
+}
+
+.quotas-modal-header {
+  margin-bottom: 1.75rem;
+  padding-right: 2.5rem;
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 1.25rem;
+}
+
+.quotas-modal-header h3 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.35rem, 2.4vw, 1.85rem);
+  color: var(--gold-300);
+  line-height: 1.25;
+  margin-top: 0.45rem;
+}
+
+[data-theme="light"] .quotas-modal-header h3 {
+  color: var(--gold-600);
+}
+
+.quotas-block {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.4rem 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.quotas-block h4 {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--gold-400);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.75rem;
+}
+
+.quotas-block p,
+.quotas-block li {
+  font-size: 0.93rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  margin-bottom: 0.6rem;
+}
+
+.quotas-block ul {
+  padding-left: 1.15rem;
+  list-style: disc;
+}
+
+.subordination-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+@media (max-width: 768px) {
+  .subordination-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.sub-tier-card {
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-sm);
+  padding: 1rem 1.1rem;
+}
+
+.sub-tier-card h5 {
+  font-family: var(--font-heading);
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 0.4rem;
+}
+
+.sub-tier-card p {
+  font-size: 0.84rem;
+  margin-bottom: 0.35rem;
+}

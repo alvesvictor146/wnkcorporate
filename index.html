@@ -27,7 +27,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="styles.css?v=20261207">
+  <link rel="stylesheet" href="styles.css?v=20261207b">
 </head>
 <body>
 
@@ -295,6 +295,37 @@
               <a href="https://api.whatsapp.com/send?phone=5511955805749&text=Ol%C3%A1!%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20Opera%C3%A7%C3%B5es%20Financeiras%20%26%20M%26A." target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="width: 100%; margin-top: 1.5rem; text-align: center;">Consultar pelo WhatsApp ➔</a>
             </div>
           </article>
+
+          <!-- Pilar 4: Estruturação com Pagamento em Dinheiro e Quotas -->
+          <article class="service-card">
+            <div class="service-img-wrapper">
+              <img src="assets/images/hero_reference.jpg" alt="Estruturação de Operações com Pagamento Parcial em Dinheiro e Quotas" loading="lazy">
+              <div class="service-img-overlay"></div>
+              <span class="service-tag" data-i18n="serv4.tag">Pilar Estruturação</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-title" data-i18n="serv4.title">Aquisição com Dinheiro e Quotas</h3>
+              <p class="service-desc" data-i18n="serv4.desc">
+                Desenho e estruturação de operações de aquisição de ativos com pagamento parcial em dinheiro e em quotas (CRI, CRA e Fundos).
+              </p>
+              <ul class="service-list">
+                <li class="service-item">
+                  <span class="bullet">◆</span>
+                  <span data-i18n="serv4.item1">Cota Única: modalidade sem divisão de séries em CRI, CRA e fundos</span>
+                </li>
+                <li class="service-item">
+                  <span class="bullet">◆</span>
+                  <span data-i18n="serv4.item2">Cota Subordinada: colchão de proteção (skin in the game) em FIDCs</span>
+                </li>
+                <li class="service-item">
+                  <span class="bullet">◆</span>
+                  <span data-i18n="serv4.item3">Subordinação e Risco: Sênior (1.ª), Mezanino (2.ª) e Júnior</span>
+                </li>
+              </ul>
+              <button type="button" class="btn btn-primary" id="openQuotasModalBtn" style="width: 100%; margin-top: 1.25rem; text-align: center;" data-i18n="serv4.details_btn">Ver Estrutura Completa</button>
+              <a href="https://api.whatsapp.com/send?phone=5511955805749&text=Ol%C3%A1!%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20Opera%C3%A7%C3%B5es%20de%20Aquisi%C3%A7%C3%A3o%20com%20Pagamento%20em%20Dinheiro%20e%20Quotas." target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="width: 100%; margin-top: 0.65rem; text-align: center;">Consultar pelo WhatsApp ➔</a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -496,6 +527,11 @@
               <span class="segment-tab-overlay"></span>
               <span class="segment-tab-title" data-i18n="segment.condominios_logisticos">Condomínios logísticos</span>
             </button>
+            <button class="segment-tab-btn" data-segment="logistica_bts_ecommerce" role="tab" aria-selected="false">
+              <img class="segment-tab-bg" src="assets/images/segment_logistico.jpg" alt="Logística & BTS Plataformas de E-Commerce" loading="lazy">
+              <span class="segment-tab-overlay"></span>
+              <span class="segment-tab-title" data-i18n="segment.logistica_bts_ecommerce">Logística & BTS Plataformas de E-Commerce</span>
+            </button>
             <button class="segment-tab-btn" data-segment="energia_eolica" role="tab" aria-selected="false">
               <img class="segment-tab-bg" src="assets/images/segments/energia_eolica.jpg" alt="Energia e Parques Eólicos" loading="lazy">
               <span class="segment-tab-overlay"></span>
@@ -571,10 +607,15 @@
               <span class="segment-tab-overlay"></span>
               <span class="segment-tab-title" data-i18n="segment.lojas_fast_food">Lojas e fast food</span>
             </button>
-            <button class="segment-tab-btn" data-segment="ma" role="tab" aria-selected="false">
-              <img class="segment-tab-bg" src="assets/images/segments/ma.jpg" alt="M&A" loading="lazy">
+            <button class="segment-tab-btn" data-segment="varejo_retail" role="tab" aria-selected="false">
+              <img class="segment-tab-bg" src="assets/images/segment_renda_urbana.jpg" alt="Varejo & Retail" loading="lazy">
               <span class="segment-tab-overlay"></span>
-              <span class="segment-tab-title" data-i18n="segment.ma">M&A</span>
+              <span class="segment-tab-title" data-i18n="segment.varejo_retail">Varejo & Retail</span>
+            </button>
+            <button class="segment-tab-btn" data-segment="ma" role="tab" aria-selected="false">
+              <img class="segment-tab-bg" src="assets/images/segments/ma.jpg" alt="Processo de Fusões e Aquisições (M&A)" loading="lazy">
+              <span class="segment-tab-overlay"></span>
+              <span class="segment-tab-title" data-i18n="segment.ma">Processo de Fusões e Aquisições (M&A)</span>
             </button>
             <button class="segment-tab-btn" data-segment="office_park" role="tab" aria-selected="false">
               <img class="segment-tab-bg" src="assets/images/segments/office_park.jpg" alt="Office Park" loading="lazy">
@@ -1199,6 +1240,65 @@
 
 
   <!-- JavaScript -->
-  <script src="script.js?v=20261207"></script>
+
+  <!-- Modal: Estruturação de Operações com Pagamento em Dinheiro e Quotas -->
+  <div class="modal-overlay" id="quotasModal" role="dialog" aria-modal="true" aria-labelledby="quotasModalTitle">
+    <div class="modal-content quotas-modal-card">
+      <button type="button" class="modal-close-btn" id="closeQuotasModalBtn" aria-label="Fechar janela">✕</button>
+      <div class="quotas-modal-header">
+        <span class="section-label" data-i18n="serv4.tag">Pilar Estruturação</span>
+        <h3 id="quotasModalTitle" data-i18n="quotas.modal_title">Desenho e Estruturação de Operações de Aquisição de Ativos com Pagamento Parcial em Dinheiro e em Quotas</h3>
+      </div>
+
+      <div class="quotas-block">
+        <h4 data-i18n="quotas.u_title">Tipo de Cotas — Cota Única</h4>
+        <p data-i18n="quotas.u_p1">Cota única de investimento é uma modalidade em que um fundo, classe de fundo ou título securitizado (como um CRI ou CRA) possui apenas um único tipo ou classe de cota, sem divisão em séries ou subclasses com regras diferentes de prioridade, risco ou remuneração.</p>
+        <p data-i18n="quotas.u_p2">Na prática, isso significa que todos os investidores que entram nessa emissão ou classe compartilham as mesmas condições básicas.</p>
+        <p><strong data-i18n="quotas.u_sub">Como funciona nos principais contextos:</strong></p>
+        <ul>
+          <li data-i18n="quotas.u_li1"><strong>Em títulos securitizados (como CRI e CRA):</strong> Existe apenas uma série/cota em vez de divisão em séries sênior, mezanino ou subordinada. Todos os investidores recebem a mesma taxa acordada e sofrem os mesmos efeitos em caso de inadimplência ou atraso dos recebíveis.</li>
+          <li data-i18n="quotas.u_li2"><strong>Em fundos ou classes de investimento:</strong> O fundo ou classe opera com uma única classe de cotas, sem separação entre subclasses com taxas, prazos ou prioridades distintas. O valor de cada cota reflete a divisão do patrimônio líquido da classe pela quantidade de cotas emitidas.</li>
+        </ul>
+      </div>
+
+      <div class="quotas-block">
+        <h4 data-i18n="quotas.s_title">Tipo de Cotas — Cota Subordinada</h4>
+        <p data-i18n="quotas.s_p1">A cota subordinada é a classe de cota de um fundo (como os FIDCs) que fica no fim da fila para receber amortizações e resgates, funcionando como colchão de proteção para as demais cotas em troca de maior potencial de retorno.</p>
+        <p><strong data-i18n="quotas.s_sub">Como funciona na prática:</strong></p>
+        <ul>
+          <li data-i18n="quotas.s_li1"><strong>Ordem de pagamento:</strong> Recebe depois das cotas sêniores e mezanino (subordinadas preferenciais), tanto na distribuição de resultados quanto na liquidação do fundo.</li>
+          <li data-i18n="quotas.s_li2"><strong>Absorção de perdas:</strong> É a primeira a sofrer perdas em casos de inadimplência dos recebíveis ou provisões (PDD), protegendo os cotistas seniores até o limite do seu valor.</li>
+          <li data-i18n="quotas.s_li3"><strong>Rentabilidade residual:</strong> Em geral, não tem meta fixa de rendimento; o retorno vem do excedente da carteira após custos e pagamento das cotas prioritárias. Se o fundo performa bem, o ganho pode ser alto; se a inadimplência sobe, o prejuízo é grande.</li>
+          <li data-i18n="quotas.s_li4"><strong>Alinhamento de interesses:</strong> Costuma ficar com o cedente (quem origina os créditos) ou partes ligadas à operação, servindo como "pele em jogo" (skin in the game) sobre a qualidade da carteira.</li>
+        </ul>
+
+        <p style="margin-top: 1rem;"><strong data-i18n="quotas.s_struct">Estrutura de subordinação e risco:</strong></p>
+        <div class="subordination-grid">
+          <div class="sub-tier-card">
+            <h5 data-i18n="quotas.t1_title">Sênior</h5>
+            <p data-i18n="quotas.t1_p1"><strong>Prioridade de pagamento:</strong> 1.ª (maior prioridade).</p>
+            <p data-i18n="quotas.t1_p2"><strong>Absorção de perdas:</strong> última a sofrer perdas.</p>
+            <p data-i18n="quotas.t1_p3"><strong>Perfil de risco/retorno:</strong> menor risco e menor retorno relativo.</p>
+          </div>
+          <div class="sub-tier-card">
+            <h5 data-i18n="quotas.t2_title">Subordinada Mezanino</h5>
+            <p data-i18n="quotas.t2_p1"><strong>Prioridade de pagamento:</strong> 2.ª (após a sênior).</p>
+            <p data-i18n="quotas.t2_p2"><strong>Absorção de perdas:</strong> intermédia (após a júnior e antes da sênior).</p>
+            <p data-i18n="quotas.t2_p3"><strong>Perfil de risco/retorno:</strong> risco intermédio e retorno intermédio.</p>
+          </div>
+          <div class="sub-tier-card">
+            <h5 data-i18n="quotas.t3_title">Subordinada / Júnior</h5>
+            <p data-i18n="quotas.t3_p1"><strong>Prioridade de pagamento:</strong> última (após a sênior e a mezanino).</p>
+            <p data-i18n="quotas.t3_p2"><strong>Absorção de perdas:</strong> 1.ª a absorver perdas.</p>
+            <p data-i18n="quotas.t3_p3"><strong>Perfil de risco/retorno:</strong> maior risco e maior potencial de retorno.</p>
+          </div>
+        </div>
+      </div>
+
+      <a href="https://api.whatsapp.com/send?phone=5511955805749&text=Ol%C3%A1!%20Gostaria%20de%20estruturar%20uma%20opera%C3%A7%C3%A3o%20com%20pagamento%20parcial%20em%20dinheiro%20e%20em%20quotas%20com%20a%20WNK%20Corporate." target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width: 100%; margin-top: 0.75rem; text-align: center;">Estruturar Operação pelo WhatsApp ➔</a>
+    </div>
+  </div>
+
+  <script src="script.js?v=20261207b"></script>
 </body>
 </html>

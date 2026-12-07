@@ -76,6 +76,40 @@ const translations = {
     "serv3.item1": "Estruturação completa de M&A (Fusões e Aquisições)",
     "serv3.item2": "Assessoria Buy-Side e Sell-Side especializada",
     "serv3.item3": "Cruzamento de métricas financeiras para valor justo de venda",
+    "serv4.tag": "Pilar Estruturação",
+    "serv4.title": "Aquisição com Dinheiro e Quotas",
+    "serv4.desc": "Desenho e estruturação de operações de aquisição de ativos com pagamento parcial em dinheiro e em quotas (CRI, CRA e Fundos).",
+    "serv4.item1": "Cota Única: modalidade sem divisão de séries em CRI, CRA e fundos",
+    "serv4.item2": "Cota Subordinada: colchão de proteção (skin in the game) em FIDCs",
+    "serv4.item3": "Subordinação e Risco: Sênior (1.ª), Mezanino (2.ª) e Júnior",
+    "serv4.details_btn": "Ver Estrutura Completa",
+    "quotas.modal_title": "Desenho e Estruturação de Operações de Aquisição de Ativos com Pagamento Parcial em Dinheiro e em Quotas",
+    "quotas.u_title": "Tipo de Cotas — Cota Única",
+    "quotas.u_p1": "Cota única de investimento é uma modalidade em que um fundo, classe de fundo ou título securitizado (como um CRI ou CRA) possui apenas um único tipo ou classe de cota, sem divisão em séries ou subclasses com regras diferentes de prioridade, risco ou remuneração.",
+    "quotas.u_p2": "Na prática, isso significa que todos os investidores que entram nessa emissão ou classe compartilham as mesmas condições básicas.",
+    "quotas.u_sub": "Como funciona nos principais contextos:",
+    "quotas.u_li1": "Em títulos securitizados (como CRI e CRA): Existe apenas uma série/cota em vez de divisão em séries sênior, mezanino ou subordinada. Todos os investidores recebem a mesma taxa acordada e sofrem os mesmos efeitos em caso de inadimplência ou atraso dos recebíveis.",
+    "quotas.u_li2": "Em fundos ou classes de investimento: O fundo ou classe opera com uma única classe de cotas, sem separação entre subclasses com taxas, prazos ou prioridades distintas. O valor de cada cota reflete a divisão do patrimônio líquido da classe pela quantidade de cotas emitidas.",
+    "quotas.s_title": "Tipo de Cotas — Cota Subordinada",
+    "quotas.s_p1": "A cota subordinada é a classe de cota de um fundo (como os FIDCs) que fica no fim da fila para receber amortizações e resgates, funcionando como colchão de proteção para as demais cotas em troca de maior potencial de retorno.",
+    "quotas.s_sub": "Como funciona na prática:",
+    "quotas.s_li1": "Ordem de pagamento: Recebe depois das cotas sêniores e mezanino (subordinadas preferenciais), tanto na distribuição de resultados quanto na liquidação do fundo.",
+    "quotas.s_li2": "Absorção de perdas: É a primeira a sofrer perdas em casos de inadimplência dos recebíveis ou provisões (PDD), protegendo os cotistas seniores até o limite do seu valor.",
+    "quotas.s_li3": "Rentabilidade residual: Em geral, não tem meta fixa de rendimento; o retorno vem do excedente da carteira após custos e pagamento das cotas prioritárias. Se o fundo performa bem, o ganho pode ser alto; se a inadimplência sobe, o prejuízo é grande.",
+    "quotas.s_li4": "Alinhamento de interesses: Costuma ficar com o cedente (quem origina os créditos) ou partes ligadas à operação, servindo como \"pele em jogo\" (skin in the game) sobre a qualidade da carteira.",
+    "quotas.s_struct": "Estrutura de subordinação e risco:",
+    "quotas.t1_title": "Sênior",
+    "quotas.t1_p1": "Prioridade de pagamento: 1.ª (maior prioridade).",
+    "quotas.t1_p2": "Absorção de perdas: última a sofrer perdas.",
+    "quotas.t1_p3": "Perfil de risco/retorno: menor risco e menor retorno relativo.",
+    "quotas.t2_title": "Subordinada Mezanino",
+    "quotas.t2_p1": "Prioridade de pagamento: 2.ª (após a sênior).",
+    "quotas.t2_p2": "Absorção de perdas: intermédia (após a júnior e antes da sênior).",
+    "quotas.t2_p3": "Perfil de risco/retorno: risco intermédio e retorno intermédio.",
+    "quotas.t3_title": "Subordinada / Júnior",
+    "quotas.t3_p1": "Prioridade de pagamento: última (após a sênior e a mezanino).",
+    "quotas.t3_p2": "Absorção de perdas: 1.ª a absorver perdas.",
+    "quotas.t3_p3": "Perfil de risco/retorno: maior risco e maior potencial de retorno.",
 
     // BTS
     "bts.label": "Especialidade Institucional",
@@ -114,6 +148,7 @@ const translations = {
     "segment.casas_aptos_exterior": "Casas e aptos no exterior",
     "segment.centros_distribuicao": "Centros de distribuição",
     "segment.condominios_logisticos": "Condomínios logísticos",
+    "segment.logistica_bts_ecommerce": "Logística & BTS Plataformas de E-Commerce",
     "segment.energia_eolica": "Energia e Parques Eólicos",
     "segment.fazendas_haras": "Fazendas e Haras",
     "segment.fazendas_mineradoras": "Fazendas e Mineradoras",
@@ -129,7 +164,8 @@ const translations = {
     "segment.lojas_big_box": "Lojas Big Box “Tijolo”",
     "segment.lojas_de_rua": "Lojas de rua",
     "segment.lojas_fast_food": "Lojas e fast food",
-    "segment.ma": "M&A",
+    "segment.varejo_retail": "Varejo & Retail",
+    "segment.ma": "Processo de Fusões e Aquisições (M&A)",
     "segment.office_park": "Office Park",
     "segment.pets": "Pets",
     "segment.portos_sec": "Portos e Portos Secos",
@@ -338,6 +374,40 @@ const translations = {
     "serv3.item1": "Full-cycle M&A structuring (Mergers & Acquisitions)",
     "serv3.item2": "Specialized Buy-Side and Sell-Side advisory",
     "serv3.item3": "Multi-variable financial modeling for fair market pricing",
+    "serv4.tag": "Structuring Pillar",
+    "serv4.title": "Cash & Quotas Acquisition",
+    "serv4.desc": "Design and structuring of asset acquisition operations with partial payment in cash and quotas (CRI, CRA, and Funds).",
+    "serv4.item1": "Single Quota: single class without series split in CRI, CRA, and funds",
+    "serv4.item2": "Subordinated Quota: protection buffer (skin in the game) in FIDCs",
+    "serv4.item3": "Subordination & Risk: Senior (1st), Mezzanine (2nd), and Junior",
+    "serv4.details_btn": "View Full Structure",
+    "quotas.modal_title": "Design & Structuring of Asset Acquisition Operations with Partial Payment in Cash and Quotas",
+    "quotas.u_title": "Quota Type — Single Quota (Cota Única)",
+    "quotas.u_p1": "A single investment quota is a structure in which a fund, fund class, or securitized security (such as a CRI or CRA) has only a single quota class, without division into series or subclasses with different priority, risk, or yield rules.",
+    "quotas.u_p2": "In practice, all investors entering that issuance or class share the same baseline terms.",
+    "quotas.u_sub": "How it works in key contexts:",
+    "quotas.u_li1": "In securitized securities (CRI & CRA): There is only one series/quota instead of senior, mezzanine, or subordinated tranches. All investors receive the same agreed rate and share the same impact in case of receivable defaults or delays.",
+    "quotas.u_li2": "In investment funds or classes: The fund operates with a single quota class, without subclasses with distinct rates, maturities, or priorities. Each quota value reflects net equity divided by issued quotas.",
+    "quotas.s_title": "Quota Type — Subordinated Quota",
+    "quotas.s_p1": "A subordinated quota is a fund share class (such as in FIDCs) that sits at the end of the payment waterfall for amortizations and redemptions, acting as a protective cushion for senior classes in exchange for higher return potential.",
+    "quotas.s_sub": "How it works in practice:",
+    "quotas.s_li1": "Payment waterfall: Paid after senior and mezzanine quotas, both in yield distributions and fund liquidation.",
+    "quotas.s_li2": "Loss absorption: First to absorb losses from receivable defaults or provisions, protecting senior holders up to its capital limit.",
+    "quotas.s_li3": "Residual yield: Usually has no fixed return target; returns come from portfolio surplus after costs and priority tranches.",
+    "quotas.s_li4": "Alignment of interests: Typically held by the originator or related parties, serving as skin in the game regarding portfolio quality.",
+    "quotas.s_struct": "Subordination and risk structure:",
+    "quotas.t1_title": "Senior",
+    "quotas.t1_p1": "Payment priority: 1st (highest priority).",
+    "quotas.t1_p2": "Loss absorption: last to absorb losses.",
+    "quotas.t1_p3": "Risk/return profile: lower risk and lower relative return.",
+    "quotas.t2_title": "Subordinated Mezzanine",
+    "quotas.t2_p1": "Payment priority: 2nd (after senior).",
+    "quotas.t2_p2": "Loss absorption: intermediate (after junior, before senior).",
+    "quotas.t2_p3": "Risk/return profile: intermediate risk and intermediate return.",
+    "quotas.t3_title": "Subordinated / Junior",
+    "quotas.t3_p1": "Payment priority: last (after senior and mezzanine).",
+    "quotas.t3_p2": "Loss absorption: 1st to absorb losses.",
+    "quotas.t3_p3": "Risk/return profile: highest risk and highest return potential.",
 
     // BTS
     "bts.label": "Institutional Benchmark",
@@ -376,6 +446,7 @@ const translations = {
     "segment.casas_aptos_exterior": "International Houses & Apartments",
     "segment.centros_distribuicao": "Distribution Centers",
     "segment.condominios_logisticos": "Logistics Parks",
+    "segment.logistica_bts_ecommerce": "Logistics & BTS E-Commerce Platforms",
     "segment.energia_eolica": "Energy & Wind Farms",
     "segment.fazendas_haras": "Farms & Stud Farms",
     "segment.fazendas_mineradoras": "Farms & Mining Operations",
@@ -391,7 +462,8 @@ const translations = {
     "segment.lojas_big_box": "Big Box Brick-and-Mortar Stores",
     "segment.lojas_de_rua": "High Street Retail Stores",
     "segment.lojas_fast_food": "Retail & Fast Food Chains",
-    "segment.ma": "Mergers & Acquisitions (M&A)",
+    "segment.varejo_retail": "Retail & Urban Yield",
+    "segment.ma": "Mergers & Acquisitions Process (M&A)",
     "segment.office_park": "Office Parks",
     "segment.pets": "Pet Retail & Veterinary Hubs",
     "segment.portos_sec": "Ports & Dry Ports",
@@ -938,6 +1010,35 @@ document.addEventListener("DOMContentLoaded", () => {
 
       // Limpar formulário
       contactForm.reset();
+    });
+  }
+
+  // Modal de Estruturação de Quotas (4º Pilar)
+  const quotasModal = document.getElementById("quotasModal");
+  const openQuotasBtn = document.getElementById("openQuotasModalBtn");
+  const closeQuotasBtn = document.getElementById("closeQuotasModalBtn");
+  if (quotasModal && openQuotasBtn) {
+    openQuotasBtn.addEventListener("click", () => {
+      quotasModal.classList.add("open");
+      document.body.style.overflow = "hidden";
+    });
+    if (closeQuotasBtn) {
+      closeQuotasBtn.addEventListener("click", () => {
+        quotasModal.classList.remove("open");
+        document.body.style.overflow = "";
+      });
+    }
+    quotasModal.addEventListener("click", (e) => {
+      if (e.target === quotasModal) {
+        quotasModal.classList.remove("open");
+        document.body.style.overflow = "";
+      }
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && quotasModal.classList.contains("open")) {
+        quotasModal.classList.remove("open");
+        document.body.style.overflow = "";
+      }
     });
   }
 });

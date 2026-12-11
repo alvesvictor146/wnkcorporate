@@ -259,6 +259,9 @@ const translations = {
     "clients.label": "Histórico de Confiança",
     "clients.title": "Empresas que Confiaram na WNK",
     "clients.subtitle": "Grandes corporações, fundos imobiliários e redes multinacionais com as quais realizamos negócios, concorrências e parcerias.",
+    "partners.label": "Ecossistema Corporativo",
+    "partners.title": "Empresas Parceiras",
+    "partners.subtitle": "Corporações, redes varejistas, operadores logísticos e fundos imobiliários conectados às nossas operações.",
     "clients.mosaic_cta": "Clique para ampliar o mosaico oficial de clientes",
 
     // Liderança
@@ -565,6 +568,9 @@ const translations = {
     "clients.label": "Track Record",
     "clients.title": "Companies That Trusted WNK",
     "clients.subtitle": "Global institutions, real estate investment trusts, and market leaders we have collaborated with.",
+    "partners.label": "Corporate Ecosystem",
+    "partners.title": "Partner Companies",
+    "partners.subtitle": "Corporations, retail chains, logistics operators, and real estate funds connected to our operations.",
     "clients.mosaic_cta": "Click to expand the official corporate client mosaic",
 
     // Liderança
@@ -1067,6 +1073,24 @@ document.addEventListener("DOMContentLoaded", () => {
       renderTrackPortfolio();
     });
   });
+
+  // Carrossel Horizontal Sequencial de Logotipos (Empresas Parceiras)
+  const partnerLogosTrack = document.getElementById("partnerLogosTrack");
+  if (partnerLogosTrack) {
+    const totalLogos = 121;
+    const fragment = document.createDocumentFragment();
+    for (let pass = 0; pass < 2; pass++) {
+      for (let i = 1; i <= totalLogos; i++) {
+        const num = String(i).padStart(3, "0");
+        const card = document.createElement("div");
+        card.className = "partner-logo-card";
+        if (pass === 1) card.setAttribute("aria-hidden", "true");
+        card.innerHTML = `<img src="assets/images/partners/logo_${num}.jpg" alt="Empresa Parceira ${i}" loading="lazy">`;
+        fragment.appendChild(card);
+      }
+    }
+    partnerLogosTrack.appendChild(fragment);
+  }
 
   // Modal de Estruturação de Quotas (4º Pilar)
   const quotasModal = document.getElementById("quotasModal");

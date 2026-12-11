@@ -27,7 +27,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="styles.css?v=20261210b">
+  <link rel="stylesheet" href="styles.css?v=20261210d">
 </head>
 <body>
 
@@ -49,6 +49,7 @@
         <a href="#track-record" class="nav-link" data-i18n="nav.track_record">Track Record</a>
         <a href="#exterior" class="nav-link" data-i18n="nav.global">Exterior</a>
         <a href="#video" class="nav-link" data-i18n="nav.video">Vídeo</a>
+        <a href="#parceiros" class="nav-link" data-i18n="nav.clients">Parceiros</a>
         <a href="#compliance" class="nav-link" data-i18n="nav.compliance">Compliance</a>
         <a href="#contato" class="nav-link" data-i18n="nav.contact">Contato</a>
         <a href="#lideranca" class="nav-link" data-i18n="nav.leadership">Liderança</a>
@@ -904,6 +905,25 @@
     </section>
 
     <!-- ========================================================================
+         EMPRESAS PARCEIRAS (CARROSSEL HORIZONTAL SEQUENCIAL DE LOGOTIPOS)
+         ======================================================================== -->
+    <section class="section clients-section" id="parceiros">
+      <div class="container text-center">
+        <span class="section-label" data-i18n="partners.label">Ecossistema Corporativo</span>
+        <h2 class="section-title text-metallic" data-i18n="partners.title">Empresas Parceiras</h2>
+        <p class="section-subtitle" data-i18n="partners.subtitle">
+          Corporações, redes varejistas, operadores logísticos e fundos imobiliários conectados às nossas operações.
+        </p>
+
+        <div class="marquee-container partner-logos-marquee">
+          <div class="partner-logos-track" id="partnerLogosTrack">
+            <!-- Renderizado sequencialmente via script.js (121 logotipos) -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
          CONTATO & ATENDIMENTO PERSONALIZADO
          ======================================================================== -->
     <section class="section contact-section" id="contato">
@@ -1251,6 +1271,6 @@
     </div>
   </div>
 
-  <script src="script.js?v=20261210c"></script>
+  <script src="script.js?v=20261210d"></script>
 </body>
 </html>

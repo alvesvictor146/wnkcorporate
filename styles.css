@@ -1967,10 +1967,18 @@ ul, ol {
   transform: scale(1.04);
 }
 
-/* Carrossel Horizontal Sequencial de Logotipos - Empresas Parceiras */
+/* Carrossel Horizontal Sequencial de Logotipos - Empresas Parceiras (Ponta a Ponta, Sem Manchas) */
 .partner-logos-marquee {
   margin-top: 2.5rem;
   padding: 1.25rem 0;
+  width: 100%;
+  max-width: 100vw;
+}
+
+.partner-logos-marquee::before,
+.partner-logos-marquee::after {
+  display: none;
+  content: none;
 }
 
 .partner-logos-track {

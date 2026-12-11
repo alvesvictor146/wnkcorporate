@@ -63,7 +63,7 @@ const translations = {
     "serv1.item3": "Adequação normativa e parametrização urbana",
 
     "serv2.tag": "Pilar Comercial",
-    "serv2.title": "Operações Imobiliárias",
+    "serv2.title": "Real Estate & Sale Leaseback & BTS",
     "serv2.desc": "Estruturação sob medida de grandes ativos, desmobilização de capital e intermediação nos mais sofisticados modelos corporativos.",
     "serv2.item1": "Desenvolvimento de BTS (Build to Suit) com câmaras frias e crossdocking",
     "serv2.item2": "Operações de Sale & Leaseback para liberação de liquidez",
@@ -369,7 +369,7 @@ const translations = {
     "serv1.item3": "Zoning parameterization and urban code compliance",
 
     "serv2.tag": "Commercial Pillar",
-    "serv2.title": "Corporate Real Estate",
+    "serv2.title": "Real Estate & Sale Leaseback & BTS",
     "serv2.desc": "Tailor-made structuring of institutional assets, capital unlocking, and mediation in complex commercial transactions.",
     "serv2.item1": "Build to Suit (BTS) with crossdocking and temperature-controlled cold rooms",
     "serv2.item2": "Sale & Leaseback strategies for corporate liquidity release",
@@ -774,68 +774,9 @@ function getAssetIconSvg(icon) {
   }
 }
 
-function getDynamicSegmentItems(segmentKey) {
-  const ptName = (translations.pt && translations.pt[`segment.${segmentKey}`]) || segmentKey;
-  const enName = (translations.en && translations.en[`segment.${segmentKey}`]) || ptName;
-  return [
-    {
-      icon: "building-2",
-      pt: `${ptName} — Compra, Venda & Aquisição`,
-      en: `${enName} — Acquisition & Sale`,
-      descPt: `Intermediação estratégica e originação confidencial de ativos em ${ptName}.`,
-      descEn: `Strategic brokerage and confidential origination of ${enName} assets.`
-    },
-    {
-      icon: "briefcase",
-      pt: `${ptName} — BTS & Locação Corporativa`,
-      en: `${enName} — BTS & Corporate Leasing`,
-      descPt: `Desenvolvimento Build to Suit e contratos de longo prazo sob medida para ${ptName}.`,
-      descEn: `Tailored Build to Suit development and long-term leases for ${enName}.`
-    },
-    {
-      icon: "trending-up",
-      pt: `${ptName} — Sale & Leaseback, Valuation & M&A`,
-      en: `${enName} — Sale & Leaseback, Valuation & M&A`,
-      descPt: `Estruturação financeira, desmobilização de capital e fusões no setor de ${ptName}.`,
-      descEn: `Financial structuring, capital release and M&A advisory in ${enName}.`
-    }
-  ];
-}
-
 function renderAssets() {
   const container = document.getElementById("assetsList");
-  if (!container) return;
-
-  const list = assetsData[currentAssetTab] || getDynamicSegmentItems(currentAssetTab);
-  container.innerHTML = "";
-
-  list.forEach(item => {
-    const pill = document.createElement("a");
-    const iconSvg = getAssetIconSvg(item.icon);
-    const title = item[currentLang] || item.pt;
-    const desc = currentLang === "en" ? (item.descEn || "") : (item.descPt || "");
-    const msg = currentLang === "pt"
-      ? `Olá! Gostaria de mais informações sobre ${title}.`
-      : `Hello! I would like more information about ${title}.`;
-    const wppUrl = `https://api.whatsapp.com/send?phone=5511955805749&text=${encodeURIComponent(msg)}`;
-
-    pill.className = "asset-pill";
-    pill.href = wppUrl;
-    pill.target = "_blank";
-    pill.rel = "noopener noreferrer";
-    pill.style.textDecoration = "none";
-
-    pill.innerHTML = `
-      <div class="asset-icon">
-        ${iconSvg}
-      </div>
-      <div class="asset-info">
-        <div class="asset-name">${title}</div>
-        ${desc ? `<div class="asset-desc">${desc}</div>` : ""}
-      </div>
-    `;
-    container.appendChild(pill);
-  });
+  if (container) container.innerHTML = "";
 }
 
 

@@ -2830,6 +2830,7 @@ ul, ol {
   display: flex;
   flex-wrap: wrap;
   gap: 0.65rem;
+  margin-top: 3rem;
   margin-bottom: 1.5rem;
 }
 

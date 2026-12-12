@@ -624,6 +624,311 @@ const translations = {
     "footer.legal_creci": "CRECI: 32.390-J",
     "footer.rights": "All rights reserved.",
     "footer.privacy": "Privacy Policy (LGPD)"
+  },
+  zh: {
+    // Nav
+    "nav.home": "首页",
+    "nav.about": "关于我们",
+    "nav.services": "核心服务",
+    "nav.bts": "定制开发 (BTS)",
+    "nav.assets": "资产类别",
+    "nav.track_record": "经典案例",
+    "nav.global": "海外地产",
+    "nav.video": "企业视频",
+    "nav.clients": "合作伙伴",
+    "nav.compliance": "合规准则",
+    "nav.contact": "联系我们",
+    "nav.leadership": "管理团队",
+    "nav.cta": "立即咨询",
+
+    // Hero
+    "hero.badge": "直通优质商业房地产投资机遇",
+    "hero.title": "高端商业地产架构、并购重组与核心资产管理",
+    "hero.desc": "WNK Corporate 整合专业房地产经纪、建筑规划设计与金融工程，为巴西及全球机构客户提供定制化解决方案。",
+    "hero.cta_primary": "联系专业顾问",
+    "hero.cta_secondary": "探索核心服务",
+    "hero.cred_creci": "CRECI 32.390-J 认证",
+    "hero.cred_cau": "CAU / CREA 建筑资质",
+    "hero.cred_global": "全球化业务布局",
+
+    // Manifesto
+    "manifesto.label": "战略定位",
+    "manifesto.quote": "“WNK Corporate 是您直通房地产市场优质核心交易的桥梁。”",
+    "manifesto.desc": "您值得信赖的商业地产战略伙伴。我们以高效敏捷的执行力，连接大型机构投资者、跨国企业与创业者，覆盖办公、零售、批发及农业综合体等多元领域。",
+    "stat.stores": "+100",
+    "stat.stores_lbl": "已售大型商业门店",
+    "stat.bts": "+80",
+    "stat.bts_lbl": "BTS 定制项目架构",
+    "stat.cities": "+40",
+    "stat.cities_lbl": "资产交易覆盖城市",
+    "stat.m2_sold": "+200万",
+    "stat.m2_sold_lbl": "平方米累计销售面积",
+    "stat.m2_leased": "+100万",
+    "stat.m2_leased_lbl": "平方米累计租赁面积",
+    "stat.slb": "+50万",
+    "stat.slb_lbl": "售后回租交易面积",
+
+    // Serviços
+    "services.label": "多学科专业实力",
+    "services.title": "端到端一体化房地产解决方案",
+    "services.subtitle": "融合专业地产经纪、建筑工程可行性与金融结构化服务，全面释放每一项核心资产的长期价值。",
+    "serv1.tag": "技术支柱",
+    "serv1.title": "建筑规划与可行性研究",
+    "serv1.desc": "依托 CAU 和 CREA 注册资质进行技术设计与城市规划评估，提前测算空间利用率与投资回报。",
+    "serv1.item1": "建筑方案设计与施工图深化",
+    "serv1.item2": "深度技术与经济可行性评估",
+    "serv1.item3": "法规合规审核与城市规划参数优化",
+
+    "serv2.tag": "商业支柱",
+    "serv2.title": "Real Estate & Sale Leaseback & BTS",
+    "serv2.desc": "为大型商业资产提供定制化交易架构、资本盘活及高端企业级不动产中介服务。",
+    "serv2.item1": "BTS 定制开发（含冷库与越库转运设施）",
+    "serv2.item2": "售后回租（Sale & Leaseback）释放企业现金流",
+    "serv2.item3": "严谨的资产估值模型与全流程尽职调查",
+    "serv2.item4": "应收账款证券化与房地产债权凭证（CRI）",
+
+    "serv3.tag": "战略支柱",
+    "serv3.title": "金融运作与并购 (M&A)",
+    "serv3.desc": "以绝对保密为前提，聚焦规模效应、市场协同与行业整合的并购重组顾问服务。",
+    "serv3.item1": "全流程并购（M&A）交易架构设计",
+    "serv3.item2": "专业买方（Buy-Side）与卖方（Sell-Side）顾问",
+    "serv3.item3": "多维财务建模以确定公允市场交易价值",
+    "serv4.tag": "架构支柱",
+    "serv4.title": "现金与份额组合收购",
+    "serv4.desc": "设计并架构部分现金与部分基金/债权份额支付的资产收购方案（CRI、CRA 及各类基金）。",
+    "serv4.item1": "单一份额（Cota Única）：CRI、CRA 及基金中不分级的统一份额",
+    "serv4.item2": "劣后份额（Cota Subordinada）：FIDC 中的风险缓冲与利益绑定机制",
+    "serv4.item3": "分级与风险结构：优先（第一顺位）、夹层（第二顺位）及劣后级",
+    "serv4.details_btn": "查看完整结构",
+    "quotas.modal_title": "部分现金与部分份额支付的资产收购交易设计与结构化方案",
+    "quotas.u_title": "份额类型 — 单一份额（Cota Única）",
+    "quotas.u_p1": "单一投资份额是指基金、基金类别或资产证券化产品（如 CRI 或 CRA）仅设单一份额类别，不划分为具有不同优先级、风险或收益规则的子系列。",
+    "quotas.u_p2": "在实际运作中，所有参与该期发行或类别的投资者享有相同的基础条件。",
+    "quotas.u_sub": "主要应用场景及运作方式：",
+    "quotas.u_li1": "资产证券化产品（如 CRI 与 CRA）：仅设单一序列，不区分优先、夹层或劣后级。所有投资者获得相同的约定利率，并在应收账款违约或逾期时承担同等影响。",
+    "quotas.u_li2": "投资基金或基金类别：以单一份额类别运作，无不同费率、期限或优先级的子类别。每份净值等于该类别净资产除以已发行份额总数。",
+    "quotas.s_title": "份额类型 — 劣后份额（Cota Subordinada）",
+    "quotas.s_p1": "劣后份额是基金（如 FIDC）中在摊还与赎回顺位上排在最后的份额类别，作为其他优先级份额的风险保护垫，以换取更高的潜在回报。",
+    "quotas.s_sub": "实际运作机制：",
+    "quotas.s_li1": "受偿顺位：无论是收益分配还是基金清算，均在优先份额和夹层份额之后受偿。",
+    "quotas.s_li2": "损失吸收：当应收账款发生违约或计提坏账准备（PDD）时首先承担损失，在其资本限额内保护优先份额持有人。",
+    "quotas.s_li3": "剩余收益：通常不设固定收益目标；回报来自扣除费用与优先级分配后的资产池超额收益。若组合表现良好则收益丰厚，若违约率上升则亏损较大。",
+    "quotas.s_li4": "利益绑定：通常由资产原始权益人或关联方持有，作为对底层资产质量的“风险共担”（Skin in the Game）。",
+    "quotas.s_struct": "分级与风险结构：",
+    "quotas.t1_title": "优先份额（Sênior）",
+    "quotas.t1_p1": "受偿优先级：第 1 顺位（最高优先级）。",
+    "quotas.t1_p2": "损失吸收：最后承担损失。",
+    "quotas.t1_p3": "风险/收益特征：风险最低，相对收益较稳健。",
+    "quotas.t2_title": "夹层劣后份额（Mezanino）",
+    "quotas.t2_p1": "受偿优先级：第 2 顺位（次于优先份额）。",
+    "quotas.t2_p2": "损失吸收：居中（次于初级劣后，先于优先份额）。",
+    "quotas.t2_p3": "风险/收益特征：中等风险与中等收益。",
+    "quotas.t3_title": "初级劣后份额（Júnior）",
+    "quotas.t3_p1": "受偿优先级：最后顺位（次于优先与夹层份额）。",
+    "quotas.t3_p2": "损失吸收：第 1 顺位吸收损失。",
+    "quotas.t3_p3": "风险/收益特征：最高风险与最高潜在收益。",
+
+    // BTS
+    "bts.label": "核心专长",
+    "bts.title": "定制开发 BTS (Build to Suit)",
+    "bts.desc": "WNK Corporate 联合一线地产合作伙伴，参与巴西及海外 BTS 竞标与开发架构，为企业量身打造完全契合运营需求的专属物业。",
+    "bts.f1_title": "竞争性招标竞价",
+    "bts.f1_desc": "参与巴西及国际大型企业私有土地与定制项目竞标。",
+    "bts.f2_title": "越库转运与智能仓储",
+    "bts.f2_desc": "专为高频周转物流打造的高效园区布局。",
+    "bts.f3_title": "冷链温控设施",
+    "bts.f3_desc": "符合医药与食品冷链标准的恒温隔热专业仓库。",
+    "bts.f4_title": "10+10 年长期租约",
+    "bts.f4_desc": "与顶级租户签署长期不可撤销合约，保障稳定现金流。",
+    "bts.badge_title": "10+10 年机构级长期合约",
+    "bts.badge_sub": "依据企业运营标准量身定制开发",
+
+    // Vídeo
+    "video.label": "官方宣传片",
+    "video.title": "动态视野下的 WNK Corporate",
+    "video.subtitle": "观看我们的企业宣传片，了解我们在多领域资产交易中的市场洞察与高效执行力。",
+
+    // Ativos
+    "assets.label": "全品类资产布局",
+    "assets.title": "核心交易资产类别",
+    "assets.subtitle": "从大型工业物流园区到高密度城市零售网点，覆盖超过 30 个商业不动产细分领域。",
+    "assets.choose_segment": "选择资产类别：",
+    "segment.academias": "健身中心",
+    "segment.aeroportos_hangar": "机场与机库",
+    "segment.area_condominio_galpoes": "物流仓储园区用地",
+    "segment.areas_mcmv": "保障性住房用地 (MCMV)",
+    "segment.arenas": "体育场馆与演艺中心",
+    "segment.armazens_alfandegados": "保税仓库",
+    "segment.bancos_digitais": "数字银行",
+    "segment.bancos_privados": "私人银行",
+    "segment.call_center": "呼叫中心与 BPO 园区",
+    "segment.casas_aptos_exterior": "海外别墅与公寓",
+    "segment.centros_distribuicao": "区域配送中心 (CD)",
+    "segment.condominios_logisticos": "现代物流园区",
+    "segment.logistica_bts_ecommerce": "物流与电商 BTS 平台",
+    "segment.energia_eolica": "能源与风力发电场",
+    "segment.fazendas_haras": "大型农场与马场",
+    "segment.fazendas_mineradoras": "农牧场与矿业资产",
+    "segment.frigorificos": "肉类冷链屠宰加工厂",
+    "segment.galpoes_retrofit": "仓库翻新改造 (RETROFIT)",
+    "segment.galpoes_refrigerados": "冷藏与冷冻仓库",
+    "segment.hidreletricas_pchs": "水电站与小型水电 (PCH)",
+    "segment.hospitais": "医院与医疗中心",
+    "segment.hoteis": "酒店与度假村",
+    "segment.ilhas": "私人海岛",
+    "segment.imoveis_exterior": "海外不动产",
+    "segment.papel_celulose": "纸浆与造纸工业",
+    "segment.lojas_big_box": "大型仓储式卖场 (Big Box)",
+    "segment.lojas_de_rua": "城市核心临街商铺",
+    "segment.lojas_fast_food": "零售与快餐连锁网点",
+    "segment.varejo_retail": "商业零售 (Retail)",
+    "segment.ma": "并购重组流程 (M&A)",
+    "segment.office_park": "商务办公园区 (Office Park)",
+    "segment.pets": "宠物连锁零售与医疗中心",
+    "segment.portos_sec": "港口与内陆旱港",
+    "segment.pousadas": "精品客栈与度假庄园",
+    "segment.power_centers": "大型商业综合体 (Power Centers)",
+    "segment.predio_monousuario": "独栋企业总部大楼",
+    "segment.predios_comerciais": "甲级商业写字楼",
+    "segment.rede_farmacias": "连锁药房网点",
+    "segment.supermercados_atacarejo": "仓储批发超市连锁 (Atacarejo)",
+    "segment.ensino_faculdades": "教育集团与大学校园",
+    "segment.supermercados_varejistas": "零售超市连锁",
+    "segment.refinaria_petroleo": "石油炼化设施",
+    "segment.retrofit": "建筑升级改造 (Retrofit)",
+    "segment.shopping_centers": "大型购物中心",
+    "segment.strip_malls": "社区商业街区 (Strip Malls)",
+    "segment.terminal_portuario": "港口货运码头",
+    "segment.terrenos_loteamento": "开发用地与土地分宗",
+    "segment.transportadoras": "货运物流与车队基地",
+    "segment.usina_etanol": "乙醇燃料工厂",
+    "segment.usina_acucar": "大型制糖厂",
+    "contact.f_or_wpp_btn": "通过 WhatsApp 直接对话 (+55 11 95580-5749)",
+
+    // Track Record
+    "track.label": "历史里程碑与代表案例",
+    "track.title": "奠定行业地位的代表性项目",
+    "track.subtitle": "与巴西领先企业集团及跨国机构合作完成的标志性地产交易。",
+    "track.c1_tag": "零售与购物中心 • 2009",
+    "track.c1_title": "ABB 资产出售架构 → Grupo Savoy",
+    "track.c1_desc": "为 ABB 与 Grupo Savoy 架构资产出售交易，促成 2009 年奥萨斯库 União 购物中心落成。",
+    "track.c1_metric": "Shopping União de Osasco",
+    "track.c2_tag": "AAA 级物流 • 100,000 m²",
+    "track.c2_title": "AAA 级物流中心租赁 → 巴西糖果集团 (GPA)",
+    "track.c2_desc": "在累西腓 CONE SUAPE 物流园为 GPA 达成 100,000 平方米超甲级仓库租赁。",
+    "track.c2_metric": "Complexo CONE Suape • 累西腓 / PE",
+    "track.c3_tag": "土地开发与结构化出售",
+    "track.c3_title": "高露洁棕榄 (Colgate-Palmolive) 土地出售",
+    "track.c3_desc": "完成高露洁棕榄工业土地出售交易，用于开发 Living Magic Osasco 住宅项目。",
+    "track.c3_metric": "Living Magic Osasco • 奥萨斯库 / SP",
+    "track.cta_btn": "通过 WhatsApp 咨询详情 ➔",
+    "track.tradition_sub": "始于 1986 年 • 40 年行业积淀",
+    "track.tradition_title": "构建房地产未来 — 1995 至 2027 年核心交易档案",
+    "track.tradition_badge": "36 项经典交易记录",
+    "track.f_all": "全部 (37)",
+    "track.f_bigbox": "Big Box 与仓储批发",
+    "track.f_cd": "区域配送中心",
+    "track.f_shopping": "Power Centers 与购物中心",
+    "track.f_terreno": "土地与住宅开发",
+
+    // Exterior
+    "global.label": "国际化布局",
+    "global.title": "全球高端房产与投资机遇",
+    "global.desc": "严选全球金融中心与高端度假胜地的豪宅、Loft 及高净值商业地产项目。",
+    "global.p1": "美国",
+    "global.p2": "法国",
+    "global.p3": "葡萄牙",
+    "global.p4": "迪拜",
+    "global.p5": "阿布扎比",
+    "global.p6": "西班牙",
+    "global.p7": "乌拉圭",
+    "global.p8": "阿根廷",
+    "global.card_title": "全球臻选豪宅与 Loft",
+    "global.card_sub": "提供跨境资产购置、架构设计与财富保护全流程顾问服务。",
+
+    // Metodologia
+    "process.label": "严谨的执行标准",
+    "process.title": "我们的业务推进流程",
+    "process.subtitle": "以机构级纪律保障投资者资本安全，并加速业主资产变现。",
+    "step1.title": "01. 需求诊断",
+    "step1.desc": "深入分析企业战略目标、物业定位及初步技术与财务可行性。",
+    "step2.title": "02. 尽职调查",
+    "step2.desc": "全面审查产权证照、潜在负债、租约条款与法律合规性。",
+    "step3.title": "03. 精准估值",
+    "step3.desc": "结合多维市场数据与财务模型，测算资产公允市场价格。",
+    "step4.title": "04. 技术架构",
+    "step4.desc": "制定建筑规划方案、城市法规适配与定制化金融交易模型。",
+    "step5.title": "05. 精准谈判",
+    "step5.desc": "向顶级机构买家保密推介并主导竞争性交易谈判。",
+    "step6.title": "06. 交割与合规",
+    "step6.desc": "以最高法律安全标准完成长期合约签署与最终资产交割。",
+
+    // Compliance
+    "compliance.label": "公司治理与诚信",
+    "compliance.title": "道德准则、透明度与合规",
+    "compliance.quote": "“在商业活动中秉持最高道德与职业操守，以客户最佳利益为先，严格遵守法律法规及各级监管部门要求，杜绝任何腐败、贿赂及洗钱行为，始终以最大透明度推进每一项交易。”",
+    "compliance.p1": "绝对透明",
+    "compliance.p2": "反腐败与反洗钱 (AML)",
+    "compliance.p3": "严格监管合规",
+    "compliance.p4": "法律安全保障",
+
+    // Clientes
+    "clients.label": "长期信赖",
+    "clients.title": "信赖 WNK 的合作企业",
+    "clients.subtitle": "与我们开展资产交易、竞标及长期合作的全球机构、房地产基金与行业龙头。",
+    "partners.label": "企业生态体系",
+    "partners.title": "合作伙伴企业",
+    "partners.subtitle": "与我们深度合作的跨国集团、零售连锁、物流运营商及房地产投资基金。",
+    "clients.mosaic_cta": "点击放大查看官方合作伙伴名录",
+
+    // Liderança
+    "leadership.label": "执行管理层",
+    "leadership.title": "执行董事与战略引领",
+    "leadership.role": "合伙创始人 & 执行董事",
+    "leadership.bio": "拥有数十年高端商业地产与金融结构化经验，主导 WNK Corporate 与全球大型零售集团、物流运营商、跨国企业及机构基金的重大交易，始终坚持绝对透明与精准执行。",
+    "leadership.c1": "CRECI 32.390-J",
+    "leadership.c2": "CAU / CREA 认证",
+    "leadership.c3": "CNPJ 20.929.539/0001-37",
+
+    // Contato
+    "contact.label": "直属顾问服务",
+    "contact.title": "开启您的商业地产合作",
+    "contact.subtitle": "我们的专业团队随时准备以最高保密标准与响应速度评估您的资产需求。",
+    "contact.phone_lbl": "直拨电话 / WhatsApp",
+    "contact.email_lbl": "主要企业邮箱",
+    "contact.email_alt_lbl": "备用联系邮箱",
+    "contact.address_lbl": "服务覆盖范围",
+    "contact.address_val": "覆盖巴西全境及欧美、中东重点市场",
+    "contact.f_title": "提交合作意向",
+    "contact.f_name": "您的姓名",
+    "contact.f_company": "公司 / 机构名称",
+    "contact.f_email": "企业邮箱",
+    "contact.f_phone": "电话 / WhatsApp（含国家区号）",
+    "contact.f_interest": "主要关注领域",
+    "contact.f_interest_def": "请选择交易类型...",
+    "contact.f_opt_bts": "定制开发 (BTS)",
+    "contact.f_opt_mna": "金融运作与并购 (M&A)",
+    "contact.f_opt_logistics": "物流与工业仓储",
+    "contact.f_opt_retail": "商业零售与购物中心",
+    "contact.f_opt_global": "海外不动产投资",
+    "contact.f_opt_valuation": "资产估值与尽职调查",
+    "contact.f_opt_other": "其他商业地产资产",
+    "contact.f_msg": "项目详情 / 留言",
+    "contact.f_lgpd": "我同意按照以下条款处理我的个人数据：",
+    "contact.f_lgpd_link": "隐私政策 (LGPD)",
+    "contact.f_submit": "发送战略咨询",
+    "contact.f_or_wpp": "或直接通过 WhatsApp 联系",
+
+    // Footer
+    "footer.desc": "直通巴西及全球优质商业房地产投资机遇的战略桥梁。",
+    "footer.nav_title": "快速导航",
+    "footer.serv_title": "核心服务",
+    "footer.legal_title": "企业资质信息",
+    "footer.legal_razao": "WNK Corporate Gestão de Imóveis",
+    "footer.legal_cnpj": "CNPJ: 20.929.539/0001-37",
+    "footer.legal_creci": "CRECI: 32.390-J",
+    "footer.rights": "版权所有。",
+    "footer.privacy": "隐私政策 (LGPD)"
   }
 };
 
@@ -696,7 +1001,7 @@ let currentAssetTab = "academias";
 function setLanguage(lang) {
   currentLang = lang;
   localStorage.setItem("wnk_lang", lang);
-  document.documentElement.setAttribute("lang", lang === "pt" ? "pt-BR" : "en");
+  document.documentElement.setAttribute("lang", lang === "pt" ? "pt-BR" : lang === "zh" ? "zh-CN" : "en");
 
   // Atualizar botões de idioma
   document.querySelectorAll(".lang-btn").forEach(btn => {
@@ -724,8 +1029,8 @@ function setLanguage(lang) {
   const video = document.getElementById("instVideo");
   if (audioStatusText && video) {
     audioStatusText.textContent = video.muted
-      ? (lang === "pt" ? "Ativar Áudio" : "Unmute")
-      : (lang === "pt" ? "Som Ativo" : "Sound On");
+      ? (lang === "pt" ? "Ativar Áudio" : lang === "zh" ? "开启声音" : "Unmute")
+      : (lang === "pt" ? "Som Ativo" : lang === "zh" ? "声音已开启" : "Sound On");
   }
 
   // Renderizar ativos no idioma selecionado
@@ -843,9 +1148,11 @@ function renderTrackPortfolio() {
   items.forEach(item => {
     const title = currentLang === "en" ? item.titleEn : item.titlePt;
     const cat = currentLang === "en" ? item.catEn : item.catPt;
-    const ctaText = currentLang === "en" ? "Details ➔" : "Detalhes ➔";
+    const ctaText = currentLang === "en" ? "Details ➔" : currentLang === "zh" ? "详情 ➔" : "Detalhes ➔";
     const msg = currentLang === "pt"
       ? `Olá! Gostaria de mais informações sobre a operação ${item.titlePt} (${item.loc} - ${item.year}).`
+      : currentLang === "zh"
+      ? `您好！我想了解有关 ${item.titleEn} (${item.loc} - ${item.year}) 项目的更多信息。`
       : `Hello! I would like more information about ${item.titleEn} (${item.loc} - ${item.year}).`;
     const wppUrl = `https://api.whatsapp.com/send?phone=5511955805749&text=${encodeURIComponent(msg)}`;
 
@@ -999,7 +1306,7 @@ document.addEventListener("DOMContentLoaded", () => {
               <line x1="23" y1="9" x2="17" y2="15"/>
               <line x1="17" y1="9" x2="23" y2="15"/>
             </svg>
-            <span id="audioStatusText">${currentLang === "pt" ? "Ativar Áudio" : "Unmute"}</span>
+            <span id="audioStatusText">${currentLang === "pt" ? "Ativar Áudio" : currentLang === "zh" ? "开启声音" : "Unmute"}</span>
           `;
           audioBtn.setAttribute("title", currentLang === "pt" ? "Ativar áudio" : "Unmute audio");
         } else {
@@ -1008,7 +1315,7 @@ document.addEventListener("DOMContentLoaded", () => {
               <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
               <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
             </svg>
-            <span id="audioStatusText">${currentLang === "pt" ? "Som Ativo" : "Sound On"}</span>
+            <span id="audioStatusText">${currentLang === "pt" ? "Som Ativo" : currentLang === "zh" ? "声音已开启" : "Sound On"}</span>
           `;
           audioBtn.setAttribute("title", currentLang === "pt" ? "Silenciar áudio" : "Mute audio");
         }
@@ -1036,7 +1343,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const lgpd = document.getElementById("formLgpd").checked;
 
       if (!lgpd) {
-        alert(currentLang === "pt" ? "Por favor aceite os termos de privacidade para continuar." : "Please agree to the privacy policy to continue.");
+        alert(currentLang === "pt" ? "Por favor aceite os termos de privacidade para continuar." : currentLang === "zh" ? "请先同意隐私政策条款后再继续。" : "Please agree to the privacy policy to continue.");
         return;
       }
 

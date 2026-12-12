@@ -610,20 +610,35 @@ ul, ol {
 }
 
 @media (max-width: 480px) {
+  .nav-brand {
+    margin-right: 0.35rem;
+  }
+
+  .nav-brand img {
+    height: 40px;
+  }
+
   .nav-header-controls,
   .nav-actions-desktop {
-    margin-right: 0.55rem;
-    gap: 0.4rem;
+    margin-right: 0.45rem;
+    gap: 0.35rem;
+    flex-shrink: 0;
+  }
+
+  .lang-toggle {
+    flex-shrink: 0;
   }
 
   .lang-btn {
-    padding: 4px 8px;
-    font-size: 0.68rem;
+    padding: 4px 6px;
+    font-size: 0.64rem;
+    white-space: nowrap;
   }
 
   .theme-toggle-btn {
-    width: 34px;
-    height: 34px;
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
   }
 }
 
